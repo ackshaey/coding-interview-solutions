@@ -1,6 +1,6 @@
 # Coding Interview Solutions
 
-My solutions to coding interview problems in Java, grouped by pattern: array, string. Each one passed the problem's tests when I submitted it.
+My solutions to coding interview problems in Java, grouped by pattern: array, string.
 
 ## Solved problems
 
