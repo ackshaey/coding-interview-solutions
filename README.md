@@ -7,6 +7,7 @@ My solutions to coding interview problems in Java, grouped by pattern: array, st
 | Problem | Pattern | Difficulty | Language | Solution |
 |---|---|---|---|---|
 | [Two Sum](https://firecode.io/solutions/two-sum?ref=gh) | Array | Easy | Java | [two-sum.java](array/two-sum/two-sum.java) |
+| [Fibonacci Number](https://firecode.io/firelogs/problems/5-nth-fibonacci-number-with-recursion?ref=gh) | Recursion | Easy | Java | [fibonacci-number.java](recursion/fibonacci-number/fibonacci-number.java) |
 | [Is Unique](https://firecode.io/firelogs/problems/1-unique-characters-in-an-ascii-string?ref=gh) | String | Easy | Java | [is-unique.java](string/is-unique/is-unique.java) |
 | [Palindrome String](https://firecode.io/firelogs/problems/2-palindrome-tester?ref=gh) | Two pointers | Easy | Java | [palindrome-string.java](two-pointers/palindrome-string/palindrome-string.java) |
 
